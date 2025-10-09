@@ -3,4 +3,13 @@
     <style name="tamanioCaracteres" parent="TextAppearance.AppCompat">
         <item name="android:textSize">40sp</item>
     </style>
+
+    <style name="estiloBotones" parent="TextAppearance.AppCompat">
+        <item name="android:textSize">20sp</item>
+        <item name="android:paddingHorizontal">45sp</item>
+        <item name="android:paddingVertical">10sp</item>
+        <item name="android:backgroundTint">@color/fondoBoton</item>
+        <item name="android:textColor">@color/textoBoton</item>
+        <item name="android:textStyle">italic</item>
+    </style>
 </resources>

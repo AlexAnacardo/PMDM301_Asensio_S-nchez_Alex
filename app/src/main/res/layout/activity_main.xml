@@ -10,17 +10,20 @@
 
     <Button
         android:id="@+id/button1"
+        style="@style/estiloBotones"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:paddingVertical="10dp"
         android:text="1"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.152"
+        app:layout_constraintHorizontal_bias="0.119"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintVertical_bias="0.499" />
 
     <Button
+        style="@style/estiloBotones"
         android:id="@+id/button2"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -31,6 +34,7 @@
         app:layout_constraintTop_toTopOf="parent" />
 
     <Button
+        style="@style/estiloBotones"
         android:id="@+id/button3"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -41,6 +45,7 @@
         app:layout_constraintTop_toTopOf="parent" />
 
     <Button
+        style="@style/estiloBotones"
         android:id="@+id/button4"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -50,6 +55,7 @@
         app:layout_constraintStart_toStartOf="@id/button1" />
 
     <Button
+        style="@style/estiloBotones"
         android:id="@+id/button5"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -58,6 +64,7 @@
         app:layout_constraintTop_toBottomOf="@id/button2" />
 
     <Button
+        style="@style/estiloBotones"
         android:id="@+id/button6"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -66,6 +73,7 @@
         app:layout_constraintTop_toBottomOf="@id/button3" />
 
     <Button
+        style="@style/estiloBotones"
         android:id="@+id/button7"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -75,6 +83,7 @@
         app:layout_constraintStart_toStartOf="@id/button4" />
 
     <Button
+        style="@style/estiloBotones"
         android:id="@+id/button8"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -83,6 +92,7 @@
         app:layout_constraintTop_toBottomOf="@id/button5" />
 
     <Button
+        style="@style/estiloBotones"
         android:id="@+id/button9"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"

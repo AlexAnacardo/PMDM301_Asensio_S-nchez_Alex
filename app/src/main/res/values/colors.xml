@@ -2,4 +2,7 @@
 <resources>
     <color name="fondo">#BDF3E4</color>
     <color name="texto">#D50808</color>
+
+    <color name="fondoBoton">#F6C8F6</color>
+    <color name="textoBoton">#E4080A</color>
 </resources>
